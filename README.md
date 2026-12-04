@@ -8,7 +8,7 @@ Toronto wants civilian crisis teams at some mental-health emergencies, but it ca
 
 If that URL does not load, try the Tableau Public view: [MHAToronto / Dashboard2](https://public.tableau.com/views/MHAToronto/Dashboard2?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-![Tableau dashboard: crisis demand, MCIT coverage, maps, and premises](Dashboard%202.png)
+![Tableau dashboard: crisis demand, MCIT coverage, maps, and premises](Dashboard.png)
 
 *Dashboard snapshot. KPI banner, day-by-hour heatmap, yearly calls vs apprehension rate, neighbourhood maps, MCIT coverage by hour, and premises type. MCIT figures describe attendance, not effectiveness.*
 
